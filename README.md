@@ -12,7 +12,7 @@ This repository is for the GitHub Actions workflow that signs the packages of th
 
 It's internal plumbing. There is nothing here to install, to run or to build on, and no documentation to read. It's public only so that the platform's other repositories can call the workflow.
 
-If you're here for VBA, Visual Basic 6 or RD-VBA, **[the RDCore repository](https://github.com/rubberduck-vba/RDCore) is where you want to be.** Questions, issues and contributions go there too.
+If you're here for VBA, Visual Basic 6 or RD-VBA, **[the RDCore repository](https://github.com/rubberduck-vba/RDCore) is where you want to be.**
 
 ## See also
 

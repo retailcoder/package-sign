@@ -12,7 +12,7 @@ Ce dépôt est destiné au _workflow_ GitHub Actions qui signe les paquets des e
 
 C'est de la plomberie interne. Il n'y a rien ici à installer, à exécuter ou à réutiliser, et aucune documentation à lire. Le dépôt n'est public que pour permettre aux autres dépôts de la plateforme d'appeler le _workflow_.
 
-Si vous cherchez VBA, Visual Basic 6 ou RD-VBA, **c'est [le dépôt RDCore](https://github.com/rubberduck-vba/RDCore) qu'il vous faut.** Les questions, les signalements et les contributions vont là aussi.
+Si vous cherchez VBA, Visual Basic 6 ou RD-VBA, **c'est [le dépôt RDCore](https://github.com/rubberduck-vba/RDCore) qu'il vous faut.**
 
 ## Voir aussi
 
